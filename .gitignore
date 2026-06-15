@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# JoyCode
+.joycode/
+
+# 数据源文件
+技术新人培训-五篇文档详细总结.md
+测试开发两年目标规划.md
+
+# 生成产物
+*.html
+技术新人培训-思维导图-踩坑记录.md
