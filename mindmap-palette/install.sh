@@ -10,7 +10,7 @@ USER_SKILL_DIR="$HOME/.claude/skills/$SKILL_NAME"
 
 # 方式 1：从本地项目安装（当前目录）
 install_local() {
-  local src="./.claude/skills/$SKILL_NAME/SKILL.md"
+  local src="$(dirname "$0")/../.claude/skills/$SKILL_NAME/SKILL.md"
   if [ -f "$src" ]; then
     mkdir -p "$USER_SKILL_DIR"
     cp "$src" "$USER_SKILL_DIR/SKILL.md"
